@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.adtest/adtest-mcp",
-  "description": "AI-only ad scoring for Claude: analyze image, video or text ads across 13 dimensions before you spend budget.",
+  "description": "AI-only ad scoring for Claude: score image, video or text ads on 13 dimensions before you spend.",
   "repository": {
     "url": "https://github.com/menaker/adtest-mcp",
     "source": "github"
