@@ -2,9 +2,16 @@
 
 [![npm](https://img.shields.io/npm/v/adtest-mcp)](https://www.npmjs.com/package/adtest-mcp) · Registry name: `ai.adtest/adtest-mcp` · License: MIT
 
-Adds an **`analyze_advert`** tool to Claude (Desktop, Code, or any MCP client) that
-runs an AI-only analysis of an advert — **image, video, or text** — through the
-AdTest API and returns a detailed scoring report.
+Adds a single **`analyze_advert`** tool to Claude (Desktop, Code, or any MCP client) that
+runs AdTest.AI's **AI-only** 13-dimension analysis of an advert — **image, video, or text** —
+and returns a detailed scoring report. (Human-panel validation is available in the
+[web app](https://app.adtest.ai) only, not through this server.)
+
+Quick add for Claude Code:
+
+```bash
+claude mcp add adtest -e ADTEST_API_KEY=adk_your_key_here -- npx -y adtest-mcp
+```
 
 ## Setup
 
