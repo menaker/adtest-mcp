@@ -5,7 +5,7 @@
   "mcpName": "ai.adtest/adtest-mcp",
   "type": "module",
   "bin": {
-    "adtest-mcp": "./index.js"
+    "adtest-mcp": "index.js"
   },
   "files": [
     "index.js",
