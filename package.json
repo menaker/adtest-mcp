@@ -1,0 +1,41 @@
+{
+  "name": "adtest-mcp",
+  "version": "1.1.0",
+  "description": "MCP server for AdTest.AI — score image, video, or text ad creatives with a 13-dimension AI analysis before you spend media budget.",
+  "mcpName": "ai.adtest/adtest-mcp",
+  "type": "module",
+  "bin": {
+    "adtest-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "ad-testing",
+    "creative-testing",
+    "advertising",
+    "marketing",
+    "ai"
+  ],
+  "homepage": "https://adtest.ai/",
+  "bugs": {
+    "url": "https://github.com/menaker/adtest-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/menaker/adtest-mcp.git"
+  },
+  "author": "AdTest.AI <support@adtest.ai> (https://adtest.ai)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

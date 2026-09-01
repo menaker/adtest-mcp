@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.adtest/adtest-mcp",
+  "description": "Score image, video or text ads with AdTest.AI's 13-dimension AI analysis before you spend budget.",
+  "repository": {
+    "url": "https://github.com/menaker/adtest-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "adtest-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ADTEST_API_KEY",
+          "description": "AdTest.AI developer API key (app.adtest.ai → Developer → Generate key). Each successful analysis costs 1 credit.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "ADTEST_API_BASE",
+          "description": "Optional API base URL override (default https://app.adtest.ai/adtest-api).",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "ADTEST_POLL_TIMEOUT_MS",
+          "description": "Optional max wait for a job in milliseconds (default 900000 = 15 min).",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "number"
+        }
+      ]
+    }
+  ],
+  "websiteUrl": "https://adtest.ai/"
+}
