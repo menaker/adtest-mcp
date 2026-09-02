@@ -94,6 +94,7 @@ when the job completes — a failed job is never billed.
 ## Links
 
 - Product: <https://adtest.ai>
+- Setup guide and FAQ: <https://adtest.ai/mcp/>
 - App and API keys: <https://app.adtest.ai>
 - Issues: <https://github.com/menaker/adtest-mcp/issues>
 
