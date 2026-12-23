@@ -1,5 +1,7 @@
 # AdTest.AI MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-menaker-adtest-mcp-70e2da43/badge.svg)](https://www.tensorblock.co/mcp/servers/github-menaker-adtest-mcp-70e2da43)
+
 [![npm](https://img.shields.io/npm/v/adtest-mcp)](https://www.npmjs.com/package/adtest-mcp) · Registry name: `ai.adtest/adtest-mcp` · License: MIT
 
 Adds a single **`analyze_advert`** tool to Claude (Desktop, Code, or any MCP client) that
